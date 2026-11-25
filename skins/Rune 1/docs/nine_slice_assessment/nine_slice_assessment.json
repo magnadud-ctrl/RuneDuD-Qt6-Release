@@ -1,0 +1,107 @@
+{
+  "note": "Diagnostic only. These test renders demonstrate the behavior of the current artwork under standard nine-slice scaling. They are not production-certified assets.",
+  "items": [
+    {
+      "id": "atlas2_panel_large",
+      "source": "crops/atlas2_panel_large.png",
+      "source_size_px": [
+        397,
+        274
+      ],
+      "suggested_insets_ltrb_px": [
+        42,
+        48,
+        42,
+        42
+      ],
+      "test_renders": [
+        {
+          "label": "wide",
+          "size_px": [
+            720,
+            400
+          ],
+          "file": "atlas2_panel_large_wide_9slice_TEST.png"
+        },
+        {
+          "label": "compact",
+          "size_px": [
+            280,
+            230
+          ],
+          "file": "atlas2_panel_large_compact_9slice_TEST.png"
+        }
+      ],
+      "status": "diagnostic_only_not_certified",
+      "reason": "Large ornate panel; top-center jewel and bottom-center ornament are fused into frame. Insets are provisional. A standard 9-slice stretches the fused center ornaments; production use requires separating those ornaments or redesigning the frame."
+    },
+    {
+      "id": "atlas2_panel_narrow",
+      "source": "crops/atlas2_panel_narrow.png",
+      "source_size_px": [
+        236,
+        274
+      ],
+      "suggested_insets_ltrb_px": [
+        34,
+        48,
+        34,
+        30
+      ],
+      "test_renders": [
+        {
+          "label": "wide",
+          "size_px": [
+            720,
+            400
+          ],
+          "file": "atlas2_panel_narrow_wide_9slice_TEST.png"
+        },
+        {
+          "label": "compact",
+          "size_px": [
+            280,
+            230
+          ],
+          "file": "atlas2_panel_narrow_compact_9slice_TEST.png"
+        }
+      ],
+      "status": "diagnostic_only_not_certified",
+      "reason": "Narrow panel; top-center jewel is fused into frame; central row lines may stretch. Insets are provisional. A standard 9-slice stretches the fused center ornaments; production use requires separating those ornaments or redesigning the frame."
+    },
+    {
+      "id": "atlas1_panel_large_purple",
+      "source": "crops/atlas1_panel_large_purple.png",
+      "source_size_px": [
+        335,
+        230
+      ],
+      "suggested_insets_ltrb_px": [
+        38,
+        42,
+        38,
+        34
+      ],
+      "test_renders": [
+        {
+          "label": "wide",
+          "size_px": [
+            720,
+            400
+          ],
+          "file": "atlas1_panel_large_purple_wide_9slice_TEST.png"
+        },
+        {
+          "label": "compact",
+          "size_px": [
+            280,
+            230
+          ],
+          "file": "atlas1_panel_large_purple_compact_9slice_TEST.png"
+        }
+      ],
+      "status": "diagnostic_only_not_certified",
+      "reason": "Purple panel; top-center jewel is fused into frame; bottom ornament is also fused. Insets are provisional. A standard 9-slice stretches the fused center ornaments; production use requires separating those ornaments or redesigning the frame."
+    }
+  ]
+}

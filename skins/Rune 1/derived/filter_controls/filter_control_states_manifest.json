@@ -1,0 +1,51 @@
+{
+  "status": "experimental_not_qt_validated",
+  "method": "Four visual states are derived from clean blank shell prototypes; dropdowns are newly drawn vector-style PNGs with no baked-in labels or values.",
+  "button_variants": {
+    "blue_standard": {
+      "normal": "derived/filter_controls/button_states/blue_standard/normal.png",
+      "hover": "derived/filter_controls/button_states/blue_standard/hover.png",
+      "pressed": "derived/filter_controls/button_states/blue_standard/pressed.png",
+      "disabled": "derived/filter_controls/button_states/blue_standard/disabled.png"
+    },
+    "steel_standard": {
+      "normal": "derived/filter_controls/button_states/steel_standard/normal.png",
+      "hover": "derived/filter_controls/button_states/steel_standard/hover.png",
+      "pressed": "derived/filter_controls/button_states/steel_standard/pressed.png",
+      "disabled": "derived/filter_controls/button_states/steel_standard/disabled.png"
+    },
+    "purple_standard": {
+      "normal": "derived/filter_controls/button_states/purple_standard/normal.png",
+      "hover": "derived/filter_controls/button_states/purple_standard/hover.png",
+      "pressed": "derived/filter_controls/button_states/purple_standard/pressed.png",
+      "disabled": "derived/filter_controls/button_states/purple_standard/disabled.png"
+    },
+    "blue_compact": {
+      "normal": "derived/filter_controls/button_states/blue_compact/normal.png",
+      "hover": "derived/filter_controls/button_states/blue_compact/hover.png",
+      "pressed": "derived/filter_controls/button_states/blue_compact/pressed.png",
+      "disabled": "derived/filter_controls/button_states/blue_compact/disabled.png"
+    },
+    "steel_compact": {
+      "normal": "derived/filter_controls/button_states/steel_compact/normal.png",
+      "hover": "derived/filter_controls/button_states/steel_compact/hover.png",
+      "pressed": "derived/filter_controls/button_states/steel_compact/pressed.png",
+      "disabled": "derived/filter_controls/button_states/steel_compact/disabled.png"
+    },
+    "purple_compact": {
+      "normal": "derived/filter_controls/button_states/purple_compact/normal.png",
+      "hover": "derived/filter_controls/button_states/purple_compact/hover.png",
+      "pressed": "derived/filter_controls/button_states/purple_compact/pressed.png",
+      "disabled": "derived/filter_controls/button_states/purple_compact/disabled.png"
+    }
+  },
+  "dropdowns": {
+    "standard": "derived/filter_controls/reconstructed_dropdowns/dropdown_standard_blank.png",
+    "compact": "derived/filter_controls/reconstructed_dropdowns/dropdown_compact_blank.png"
+  },
+  "limitations": [
+    "Hover/pressed/disabled are visual treatments, not yet confirmed against the intended Qt interaction design.",
+    "No Qt rendering, scaling, focus, keyboard, or accessibility tests have been performed.",
+    "The filter group card and source-derived filter backgrounds remain experimental."
+  ]
+}

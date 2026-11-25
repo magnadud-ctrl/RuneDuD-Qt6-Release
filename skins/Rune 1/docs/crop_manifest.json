@@ -1,0 +1,367 @@
+{
+  "note": "Coordinate inventory and raw crops only. Not the final Custom Skin manifest.",
+  "source_image_analysis": {
+    "atlas1": {
+      "file": "a_high_resolution_game_ui_asset_atlas_gui_skin.png",
+      "size_px": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_min_max": [
+        0,
+        253
+      ],
+      "fully_transparent_pixels": 78931,
+      "fully_opaque_pixels": 0,
+      "semi_transparent_pixels": 1493933
+    },
+    "atlas2": {
+      "file": "a_high_resolution_polished_game_ui_skin_asset_she.png",
+      "size_px": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_min_max": [
+        0,
+        253
+      ],
+      "fully_transparent_pixels": 51577,
+      "fully_opaque_pixels": 0,
+      "semi_transparent_pixels": 1521287
+    },
+    "background": {
+      "file": "Mystical Floating Ruins Arena.png",
+      "size_px": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "alpha_min_max": [
+        217,
+        251
+      ],
+      "fully_transparent_pixels": 0,
+      "fully_opaque_pixels": 0,
+      "semi_transparent_pixels": 1573352
+    }
+  },
+  "assets": [
+    {
+      "id": "panel_detail_rune",
+      "source": "atlas1",
+      "source_file": "a_high_resolution_game_ui_asset_atlas_gui_skin.png",
+      "bbox_xyxy": [
+        12,
+        12,
+        318,
+        244
+      ],
+      "crop_file": "crops/atlas1_panel_detail_rune.png",
+      "category": "panel",
+      "status": "raw_crop_not_production_ready",
+      "notes": "contains baked-in title text; reference only"
+    },
+    {
+      "id": "panel_efficiency",
+      "source": "atlas1",
+      "source_file": "a_high_resolution_game_ui_asset_atlas_gui_skin.png",
+      "bbox_xyxy": [
+        700,
+        12,
+        1000,
+        242
+      ],
+      "crop_file": "crops/atlas1_panel_efficiency.png",
+      "category": "panel",
+      "status": "raw_crop_not_production_ready",
+      "notes": "contains baked-in title text; reference only"
+    },
+    {
+      "id": "panel_large_purple",
+      "source": "atlas1",
+      "source_file": "a_high_resolution_game_ui_asset_atlas_gui_skin.png",
+      "bbox_xyxy": [
+        950,
+        495,
+        1285,
+        725
+      ],
+      "crop_file": "crops/atlas1_panel_large_purple.png",
+      "category": "panel",
+      "status": "raw_crop_not_production_ready",
+      "notes": "candidate 9-slice source; background not removed"
+    },
+    {
+      "id": "panel_sidebar",
+      "source": "atlas1",
+      "source_file": "a_high_resolution_game_ui_asset_atlas_gui_skin.png",
+      "bbox_xyxy": [
+        12,
+        414,
+        245,
+        732
+      ],
+      "crop_file": "crops/atlas1_panel_sidebar.png",
+      "category": "panel",
+      "status": "raw_crop_not_production_ready",
+      "notes": "candidate list panel; scrollbar overlaps crop"
+    },
+    {
+      "id": "panel_right_list",
+      "source": "atlas1",
+      "source_file": "a_high_resolution_game_ui_asset_atlas_gui_skin.png",
+      "bbox_xyxy": [
+        1300,
+        495,
+        1525,
+        725
+      ],
+      "crop_file": "crops/atlas1_panel_right_list.png",
+      "category": "panel",
+      "status": "raw_crop_not_production_ready",
+      "notes": "candidate list panel; scrollbar included"
+    },
+    {
+      "id": "filter_group_rune_type_gem_grind",
+      "source": "atlas1",
+      "source_file": "a_high_resolution_game_ui_asset_atlas_gui_skin.png",
+      "bbox_xyxy": [
+        1030,
+        245,
+        1308,
+        475
+      ],
+      "crop_file": "crops/atlas1_filter_group_rune_type_gem_grind.png",
+      "category": "filter",
+      "status": "raw_crop_not_production_ready",
+      "notes": "text is baked into source"
+    },
+    {
+      "id": "filter_group_main_local_line",
+      "source": "atlas1",
+      "source_file": "a_high_resolution_game_ui_asset_atlas_gui_skin.png",
+      "bbox_xyxy": [
+        1315,
+        245,
+        1523,
+        475
+      ],
+      "crop_file": "crops/atlas1_filter_group_main_local_line.png",
+      "category": "filter",
+      "status": "raw_crop_not_production_ready",
+      "notes": "text is baked into source"
+    },
+    {
+      "id": "toolbar_action_buttons",
+      "source": "atlas1",
+      "source_file": "a_high_resolution_game_ui_asset_atlas_gui_skin.png",
+      "bbox_xyxy": [
+        14,
+        263,
+        620,
+        395
+      ],
+      "crop_file": "crops/atlas1_toolbar_action_buttons.png",
+      "category": "button",
+      "status": "raw_crop_not_production_ready",
+      "notes": "multiple buttons in one crop; requires individual segmentation"
+    },
+    {
+      "id": "utility_icon_buttons",
+      "source": "atlas1",
+      "source_file": "a_high_resolution_game_ui_asset_atlas_gui_skin.png",
+      "bbox_xyxy": [
+        630,
+        263,
+        910,
+        395
+      ],
+      "crop_file": "crops/atlas1_utility_icon_buttons.png",
+      "category": "button",
+      "status": "raw_crop_not_production_ready",
+      "notes": "multiple icon buttons; requires individual segmentation"
+    },
+    {
+      "id": "slider_and_progress_assets",
+      "source": "atlas1",
+      "source_file": "a_high_resolution_game_ui_asset_atlas_gui_skin.png",
+      "bbox_xyxy": [
+        12,
+        742,
+        325,
+        1005
+      ],
+      "crop_file": "crops/atlas1_slider_and_progress_assets.png",
+      "category": "control",
+      "status": "raw_crop_not_production_ready",
+      "notes": "multiple bars and sliders in one crop"
+    },
+    {
+      "id": "panel_large",
+      "source": "atlas2",
+      "source_file": "a_high_resolution_polished_game_ui_skin_asset_she.png",
+      "bbox_xyxy": [
+        10,
+        8,
+        407,
+        282
+      ],
+      "crop_file": "crops/atlas2_panel_large.png",
+      "category": "panel",
+      "status": "raw_crop_not_production_ready",
+      "notes": "candidate 9-slice source; background not removed"
+    },
+    {
+      "id": "panel_narrow",
+      "source": "atlas2",
+      "source_file": "a_high_resolution_polished_game_ui_skin_asset_she.png",
+      "bbox_xyxy": [
+        414,
+        8,
+        650,
+        282
+      ],
+      "crop_file": "crops/atlas2_panel_narrow.png",
+      "category": "panel",
+      "status": "raw_crop_not_production_ready",
+      "notes": "candidate 9-slice source; background not removed"
+    },
+    {
+      "id": "panel_wide",
+      "source": "atlas2",
+      "source_file": "a_high_resolution_polished_game_ui_skin_asset_she.png",
+      "bbox_xyxy": [
+        656,
+        8,
+        1055,
+        282
+      ],
+      "crop_file": "crops/atlas2_panel_wide.png",
+      "category": "panel",
+      "status": "raw_crop_not_production_ready",
+      "notes": "candidate 9-slice source; background not removed"
+    },
+    {
+      "id": "panel_control_cluster",
+      "source": "atlas2",
+      "source_file": "a_high_resolution_polished_game_ui_skin_asset_she.png",
+      "bbox_xyxy": [
+        1060,
+        8,
+        1500,
+        282
+      ],
+      "crop_file": "crops/atlas2_panel_control_cluster.png",
+      "category": "panel",
+      "status": "raw_crop_not_production_ready",
+      "notes": "contains multiple controls; not an individual component"
+    },
+    {
+      "id": "scrollable_list_panel",
+      "source": "atlas2",
+      "source_file": "a_high_resolution_polished_game_ui_skin_asset_she.png",
+      "bbox_xyxy": [
+        12,
+        484,
+        267,
+        780
+      ],
+      "crop_file": "crops/atlas2_scrollable_list_panel.png",
+      "category": "panel",
+      "status": "raw_crop_not_production_ready",
+      "notes": "includes scrollbar; needs separation"
+    },
+    {
+      "id": "toolbar_icon_buttons",
+      "source": "atlas2",
+      "source_file": "a_high_resolution_polished_game_ui_skin_asset_she.png",
+      "bbox_xyxy": [
+        15,
+        292,
+        910,
+        355
+      ],
+      "crop_file": "crops/atlas2_toolbar_icon_buttons.png",
+      "category": "button",
+      "status": "raw_crop_not_production_ready",
+      "notes": "row of icon buttons; needs individual segmentation"
+    },
+    {
+      "id": "colored_button_states_candidates",
+      "source": "atlas2",
+      "source_file": "a_high_resolution_polished_game_ui_skin_asset_she.png",
+      "bbox_xyxy": [
+        15,
+        365,
+        910,
+        480
+      ],
+      "crop_file": "crops/atlas2_colored_button_states_candidates.png",
+      "category": "button",
+      "status": "raw_crop_not_production_ready",
+      "notes": "visual color variants are not verified interaction states"
+    },
+    {
+      "id": "checkbox_toggle_cluster",
+      "source": "atlas2",
+      "source_file": "a_high_resolution_polished_game_ui_skin_asset_she.png",
+      "bbox_xyxy": [
+        925,
+        292,
+        1135,
+        480
+      ],
+      "crop_file": "crops/atlas2_checkbox_toggle_cluster.png",
+      "category": "control",
+      "status": "raw_crop_not_production_ready",
+      "notes": "cluster of toggles and checkboxes"
+    },
+    {
+      "id": "slider_cluster",
+      "source": "atlas2",
+      "source_file": "a_high_resolution_polished_game_ui_skin_asset_she.png",
+      "bbox_xyxy": [
+        705,
+        490,
+        970,
+        610
+      ],
+      "crop_file": "crops/atlas2_slider_cluster.png",
+      "category": "control",
+      "status": "raw_crop_not_production_ready",
+      "notes": "slider and star rating region"
+    },
+    {
+      "id": "banners",
+      "source": "atlas2",
+      "source_file": "a_high_resolution_polished_game_ui_skin_asset_she.png",
+      "bbox_xyxy": [
+        1210,
+        555,
+        1525,
+        780
+      ],
+      "crop_file": "crops/atlas2_banners.png",
+      "category": "decoration",
+      "status": "raw_crop_not_production_ready",
+      "notes": "multiple banners; crop includes neighboring items"
+    },
+    {
+      "id": "progress_bars",
+      "source": "atlas2",
+      "source_file": "a_high_resolution_polished_game_ui_skin_asset_she.png",
+      "bbox_xyxy": [
+        12,
+        790,
+        250,
+        1008
+      ],
+      "crop_file": "crops/atlas2_progress_bars.png",
+      "category": "control",
+      "status": "raw_crop_not_production_ready",
+      "notes": "multiple progress bars"
+    }
+  ]
+}

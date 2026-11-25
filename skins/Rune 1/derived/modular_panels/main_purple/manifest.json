@@ -1,0 +1,89 @@
+{
+  "component": "main_purple_panel_modular_experiment",
+  "source": "crops/atlas1_panel_large_purple.png",
+  "source_size_px": [
+    335,
+    230
+  ],
+  "status": "experimental_not_production_approved",
+  "strategy": "Fixed ornate corners and fixed central crown; independent top-left/top-right segments, side edges, bottom edge and scalable center.",
+  "source_regions_px": {
+    "tl": [
+      0,
+      0,
+      42,
+      42
+    ],
+    "tr": [
+      293,
+      0,
+      335,
+      42
+    ],
+    "bl": [
+      0,
+      188,
+      42,
+      230
+    ],
+    "br": [
+      293,
+      188,
+      335,
+      230
+    ],
+    "top_left": [
+      42,
+      0,
+      126,
+      44
+    ],
+    "top_ornament_fixed": [
+      126,
+      0,
+      210,
+      58
+    ],
+    "top_right": [
+      210,
+      0,
+      293,
+      44
+    ],
+    "left_edge": [
+      0,
+      42,
+      42,
+      188
+    ],
+    "right_edge": [
+      293,
+      42,
+      335,
+      188
+    ],
+    "bottom_edge": [
+      42,
+      188,
+      293,
+      230
+    ],
+    "center": [
+      42,
+      44,
+      293,
+      188
+    ]
+  },
+  "previews": [
+    "preview_wide_560x360.png",
+    "preview_compact_430x300.png",
+    "preview_tall_430x500.png"
+  ],
+  "limitations": [
+    "The source crop is raster artwork with semi-transparent edge pixels; no automatic background removal was performed.",
+    "Top ornament remains attached to a small section of the top border and must be checked at target sizes.",
+    "Preview is a Python composition, not a Qt SkinPainter runtime test.",
+    "Nine-slice margins and minimum supported dimensions remain provisional."
+  ]
+}
