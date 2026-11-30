@@ -1,0 +1,74 @@
+{
+  "toolbar_actions": [
+    {
+      "action": "Abrir / Exportação",
+      "candidate_asset": "crops/individual/icon_folder_open.png",
+      "status": "candidate",
+      "notes": "The folder-open icon is the closest isolated visual. Confirm whether this action represents opening/importing or export before final naming."
+    },
+    {
+      "action": "Recarregar",
+      "candidate_asset": "crops/individual/icon_refresh.png",
+      "status": "candidate",
+      "notes": "Refresh icon isolated. Four interaction states are not available."
+    },
+    {
+      "action": "Barra Lateral",
+      "candidate_asset": null,
+      "status": "missing",
+      "notes": "No dedicated sidebar/navigation icon is cleanly isolated in the current atlases."
+    },
+    {
+      "action": "Filtros",
+      "candidate_asset": "crops/individual/atlas1_icon_filter.png",
+      "status": "candidate",
+      "notes": "Filter icon isolated. Four interaction states are not available."
+    },
+    {
+      "action": "Detalhes",
+      "candidate_asset": "crops/individual/atlas1_icon_info.png",
+      "status": "candidate",
+      "notes": "Information icon is a possible Details symbol; confirm visual semantics during integration."
+    },
+    {
+      "action": "Gráfico",
+      "candidate_asset": "crops/individual/atlas1_icon_graph.png",
+      "status": "candidate",
+      "notes": "Bar-chart icon isolated. Four interaction states are not available."
+    }
+  ],
+  "state_requirements": {
+    "required_states": [
+      "normal",
+      "hover",
+      "pressed",
+      "disabled"
+    ],
+    "toolbar_button_count": 6,
+    "required_asset_variants": 24,
+    "verified_state_sets": 0,
+    "note": "Color variations in the atlas are not evidence of interaction states. Do not assign them to states without a visual/functional specification."
+  },
+  "panel_scaling": {
+    "test_sizes_px": [
+      [
+        720,
+        400
+      ],
+      [
+        280,
+        230
+      ]
+    ],
+    "candidate_insets_are_provisional": true,
+    "standard_nine_slice_certified": false,
+    "main_issue": "Ornamental center gems and lower decorations are fused to the panel artwork. They visibly compress/stretch when the center band is resized. A production solution should separate the ornament as a fixed-size overlay or reconstruct a plain frame base."
+  },
+  "next_steps": [
+    "Separate the toolbar icon/plate layers where possible.",
+    "Create or source a dedicated sidebar icon from existing atlas material only if it can be isolated without inventing artwork.",
+    "Prepare explicit normal/hover/pressed/disabled states for each of the six toolbar actions.",
+    "Separate panel center ornaments from scalable frame bases, then rerun 9-slice previews.",
+    "Validate all assets against the actual Qt Custom Skin engine manifest schema and target widget dimensions."
+  ]
+}

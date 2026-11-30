@@ -1,0 +1,2381 @@
+{
+  "count": 264,
+  "assets": [
+    {
+      "id": "crops.atlas1.filter.group.main.local.line",
+      "file": "crops/atlas1_filter_group_main_local_line.png",
+      "size_px": [
+        208,
+        230
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas1.filter.group.rune.type.gem.grind",
+      "file": "crops/atlas1_filter_group_rune_type_gem_grind.png",
+      "size_px": [
+        278,
+        230
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas1.panel.detail.rune",
+      "file": "crops/atlas1_panel_detail_rune.png",
+      "size_px": [
+        306,
+        232
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas1.panel.efficiency",
+      "file": "crops/atlas1_panel_efficiency.png",
+      "size_px": [
+        300,
+        230
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas1.panel.large.purple",
+      "file": "crops/atlas1_panel_large_purple.png",
+      "size_px": [
+        335,
+        230
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas1.panel.right.list",
+      "file": "crops/atlas1_panel_right_list.png",
+      "size_px": [
+        225,
+        230
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas1.panel.sidebar",
+      "file": "crops/atlas1_panel_sidebar.png",
+      "size_px": [
+        233,
+        318
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas1.slider.and.progress.assets",
+      "file": "crops/atlas1_slider_and_progress_assets.png",
+      "size_px": [
+        313,
+        263
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas1.toolbar.action.buttons",
+      "file": "crops/atlas1_toolbar_action_buttons.png",
+      "size_px": [
+        606,
+        132
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas1.utility.icon.buttons",
+      "file": "crops/atlas1_utility_icon_buttons.png",
+      "size_px": [
+        280,
+        132
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas2.banners",
+      "file": "crops/atlas2_banners.png",
+      "size_px": [
+        315,
+        225
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas2.checkbox.toggle.cluster",
+      "file": "crops/atlas2_checkbox_toggle_cluster.png",
+      "size_px": [
+        210,
+        188
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas2.colored.button.states.candidates",
+      "file": "crops/atlas2_colored_button_states_candidates.png",
+      "size_px": [
+        895,
+        115
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas2.panel.control.cluster",
+      "file": "crops/atlas2_panel_control_cluster.png",
+      "size_px": [
+        440,
+        274
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas2.panel.large",
+      "file": "crops/atlas2_panel_large.png",
+      "size_px": [
+        397,
+        274
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas2.panel.narrow",
+      "file": "crops/atlas2_panel_narrow.png",
+      "size_px": [
+        236,
+        274
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas2.panel.wide",
+      "file": "crops/atlas2_panel_wide.png",
+      "size_px": [
+        399,
+        274
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas2.progress.bars",
+      "file": "crops/atlas2_progress_bars.png",
+      "size_px": [
+        238,
+        218
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas2.scrollable.list.panel",
+      "file": "crops/atlas2_scrollable_list_panel.png",
+      "size_px": [
+        255,
+        296
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas2.slider.cluster",
+      "file": "crops/atlas2_slider_cluster.png",
+      "size_px": [
+        265,
+        120
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.atlas2.toolbar.icon.buttons",
+      "file": "crops/atlas2_toolbar_icon_buttons.png",
+      "size_px": [
+        895,
+        63
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.atlas1.icon.crown",
+      "file": "crops/individual/atlas1_icon_crown.png",
+      "size_px": [
+        65,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.atlas1.icon.filter",
+      "file": "crops/individual/atlas1_icon_filter.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.atlas1.icon.graph",
+      "file": "crops/individual/atlas1_icon_graph.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.atlas1.icon.help",
+      "file": "crops/individual/atlas1_icon_help.png",
+      "size_px": [
+        66,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.atlas1.icon.info",
+      "file": "crops/individual/atlas1_icon_info.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.atlas1.icon.search",
+      "file": "crops/individual/atlas1_icon_search.png",
+      "size_px": [
+        66,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.atlas1.icon.settings",
+      "file": "crops/individual/atlas1_icon_settings.png",
+      "size_px": [
+        65,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.atlas1.icon.star",
+      "file": "crops/individual/atlas1_icon_star.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.blank.button.row.a.01",
+      "file": "crops/individual/blank_button_row_a_01.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.blank.button.row.a.02",
+      "file": "crops/individual/blank_button_row_a_02.png",
+      "size_px": [
+        119,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.blank.button.row.a.03",
+      "file": "crops/individual/blank_button_row_a_03.png",
+      "size_px": [
+        138,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.blank.button.row.a.04",
+      "file": "crops/individual/blank_button_row_a_04.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.blank.button.row.a.05",
+      "file": "crops/individual/blank_button_row_a_05.png",
+      "size_px": [
+        129,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.blank.button.row.a.06",
+      "file": "crops/individual/blank_button_row_a_06.png",
+      "size_px": [
+        131,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.blank.button.row.a.07",
+      "file": "crops/individual/blank_button_row_a_07.png",
+      "size_px": [
+        103,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.blank.button.row.b.01",
+      "file": "crops/individual/blank_button_row_b_01.png",
+      "size_px": [
+        132,
+        60
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.blank.button.row.b.02",
+      "file": "crops/individual/blank_button_row_b_02.png",
+      "size_px": [
+        119,
+        60
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.blank.button.row.b.03",
+      "file": "crops/individual/blank_button_row_b_03.png",
+      "size_px": [
+        138,
+        60
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.blank.button.row.b.04",
+      "file": "crops/individual/blank_button_row_b_04.png",
+      "size_px": [
+        132,
+        60
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.blank.button.row.b.05",
+      "file": "crops/individual/blank_button_row_b_05.png",
+      "size_px": [
+        129,
+        60
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.blank.button.row.b.06",
+      "file": "crops/individual/blank_button_row_b_06.png",
+      "size_px": [
+        131,
+        60
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.blank.button.row.b.07",
+      "file": "crops/individual/blank_button_row_b_07.png",
+      "size_px": [
+        103,
+        60
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.icon.crown",
+      "file": "crops/individual/icon_crown.png",
+      "size_px": [
+        102,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.icon.export",
+      "file": "crops/individual/icon_export.png",
+      "size_px": [
+        110,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.icon.favorite",
+      "file": "crops/individual/icon_favorite.png",
+      "size_px": [
+        107,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.icon.folder.open",
+      "file": "crops/individual/icon_folder_open.png",
+      "size_px": [
+        130,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.icon.info",
+      "file": "crops/individual/icon_info.png",
+      "size_px": [
+        98,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.icon.refresh",
+      "file": "crops/individual/icon_refresh.png",
+      "size_px": [
+        117,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.icon.search",
+      "file": "crops/individual/icon_search.png",
+      "size_px": [
+        108,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "crops.individual.icon.settings",
+      "file": "crops/individual/icon_settings.png",
+      "size_px": [
+        110,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.blue.compact.disabled",
+      "file": "derived/filter_controls/button_states/blue_compact/disabled.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.blue.compact.hover",
+      "file": "derived/filter_controls/button_states/blue_compact/hover.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.blue.compact.normal",
+      "file": "derived/filter_controls/button_states/blue_compact/normal.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.blue.compact.pressed",
+      "file": "derived/filter_controls/button_states/blue_compact/pressed.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.blue.standard.disabled",
+      "file": "derived/filter_controls/button_states/blue_standard/disabled.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.blue.standard.hover",
+      "file": "derived/filter_controls/button_states/blue_standard/hover.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.blue.standard.normal",
+      "file": "derived/filter_controls/button_states/blue_standard/normal.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.blue.standard.pressed",
+      "file": "derived/filter_controls/button_states/blue_standard/pressed.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.purple.compact.disabled",
+      "file": "derived/filter_controls/button_states/purple_compact/disabled.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.purple.compact.hover",
+      "file": "derived/filter_controls/button_states/purple_compact/hover.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.purple.compact.normal",
+      "file": "derived/filter_controls/button_states/purple_compact/normal.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.purple.compact.pressed",
+      "file": "derived/filter_controls/button_states/purple_compact/pressed.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.purple.standard.disabled",
+      "file": "derived/filter_controls/button_states/purple_standard/disabled.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.purple.standard.hover",
+      "file": "derived/filter_controls/button_states/purple_standard/hover.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.purple.standard.normal",
+      "file": "derived/filter_controls/button_states/purple_standard/normal.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.purple.standard.pressed",
+      "file": "derived/filter_controls/button_states/purple_standard/pressed.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.steel.compact.disabled",
+      "file": "derived/filter_controls/button_states/steel_compact/disabled.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.steel.compact.hover",
+      "file": "derived/filter_controls/button_states/steel_compact/hover.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.steel.compact.normal",
+      "file": "derived/filter_controls/button_states/steel_compact/normal.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.steel.compact.pressed",
+      "file": "derived/filter_controls/button_states/steel_compact/pressed.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.steel.standard.disabled",
+      "file": "derived/filter_controls/button_states/steel_standard/disabled.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.steel.standard.hover",
+      "file": "derived/filter_controls/button_states/steel_standard/hover.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.steel.standard.normal",
+      "file": "derived/filter_controls/button_states/steel_standard/normal.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.button.states.steel.standard.pressed",
+      "file": "derived/filter_controls/button_states/steel_standard/pressed.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.experimental.textless.button.shells.gem.all.textless.experiment",
+      "file": "derived/filter_controls/experimental_textless_button_shells/gem_all_textless_experiment.png",
+      "size_px": [
+        107,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.experimental.textless.button.shells.gem.max.hero.textless.experiment",
+      "file": "derived/filter_controls/experimental_textless_button_shells/gem_max_hero_textless_experiment.png",
+      "size_px": [
+        140,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.experimental.textless.button.shells.grind.all.textless.experiment",
+      "file": "derived/filter_controls/experimental_textless_button_shells/grind_all_textless_experiment.png",
+      "size_px": [
+        28,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.experimental.textless.button.shells.grind.plus.0.textless.experiment",
+      "file": "derived/filter_controls/experimental_textless_button_shells/grind_plus_0_textless_experiment.png",
+      "size_px": [
+        42,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.experimental.textless.button.shells.grind.plus.12.textless.experiment",
+      "file": "derived/filter_controls/experimental_textless_button_shells/grind_plus_12_textless_experiment.png",
+      "size_px": [
+        42,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.experimental.textless.button.shells.grind.plus.3.textless.experiment",
+      "file": "derived/filter_controls/experimental_textless_button_shells/grind_plus_3_textless_experiment.png",
+      "size_px": [
+        42,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.experimental.textless.button.shells.grind.plus.6.textless.experiment",
+      "file": "derived/filter_controls/experimental_textless_button_shells/grind_plus_6_textless_experiment.png",
+      "size_px": [
+        42,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.experimental.textless.button.shells.grind.plus.9.textless.experiment",
+      "file": "derived/filter_controls/experimental_textless_button_shells/grind_plus_9_textless_experiment.png",
+      "size_px": [
+        42,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.experimental.textless.button.shells.rune.type.all.textless.experiment",
+      "file": "derived/filter_controls/experimental_textless_button_shells/rune_type_all_textless_experiment.png",
+      "size_px": [
+        77,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.experimental.textless.button.shells.rune.type.ancient.textless.experiment",
+      "file": "derived/filter_controls/experimental_textless_button_shells/rune_type_ancient_textless_experiment.png",
+      "size_px": [
+        85,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.experimental.textless.button.shells.rune.type.normal.textless.experiment",
+      "file": "derived/filter_controls/experimental_textless_button_shells/rune_type_normal_textless_experiment.png",
+      "size_px": [
+        79,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.gem.all.button",
+      "file": "derived/filter_controls/gem_all_button.png",
+      "size_px": [
+        107,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.gem.filter.card",
+      "file": "derived/filter_controls/gem_filter_card.png",
+      "size_px": [
+        274,
+        75
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.gem.max.hero.button",
+      "file": "derived/filter_controls/gem_max_hero_button.png",
+      "size_px": [
+        140,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.grind.all.button",
+      "file": "derived/filter_controls/grind_all_button.png",
+      "size_px": [
+        28,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.grind.filter.card",
+      "file": "derived/filter_controls/grind_filter_card.png",
+      "size_px": [
+        274,
+        74
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.grind.plus.0.button",
+      "file": "derived/filter_controls/grind_plus_0_button.png",
+      "size_px": [
+        42,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.grind.plus.12.button",
+      "file": "derived/filter_controls/grind_plus_12_button.png",
+      "size_px": [
+        42,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.grind.plus.3.button",
+      "file": "derived/filter_controls/grind_plus_3_button.png",
+      "size_px": [
+        42,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.grind.plus.6.button",
+      "file": "derived/filter_controls/grind_plus_6_button.png",
+      "size_px": [
+        42,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.grind.plus.9.button",
+      "file": "derived/filter_controls/grind_plus_9_button.png",
+      "size_px": [
+        42,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.line.number.filter.card",
+      "file": "derived/filter_controls/line_number_filter_card.png",
+      "size_px": [
+        202,
+        72
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.line.number.selector.shell",
+      "file": "derived/filter_controls/line_number_selector_shell.png",
+      "size_px": [
+        187,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.main.stat.dropdown.shell",
+      "file": "derived/filter_controls/main_stat_dropdown_shell.png",
+      "size_px": [
+        187,
+        42
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.main.stat.filter.card",
+      "file": "derived/filter_controls/main_stat_filter_card.png",
+      "size_px": [
+        202,
+        73
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.reconstructed.dropdowns.dropdown.compact.blank",
+      "file": "derived/filter_controls/reconstructed_dropdowns/dropdown_compact_blank.png",
+      "size_px": [
+        170,
+        38
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.reconstructed.dropdowns.dropdown.standard.blank",
+      "file": "derived/filter_controls/reconstructed_dropdowns/dropdown_standard_blank.png",
+      "size_px": [
+        240,
+        44
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.reconstructed.shells.blue.selected.compact.blank",
+      "file": "derived/filter_controls/reconstructed_shells/blue_selected_compact_blank.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.reconstructed.shells.blue.selected.standard.blank",
+      "file": "derived/filter_controls/reconstructed_shells/blue_selected_standard_blank.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.reconstructed.shells.filter.group.card.blank",
+      "file": "derived/filter_controls/reconstructed_shells/filter_group_card_blank.png",
+      "size_px": [
+        274,
+        75
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.reconstructed.shells.purple.selected.compact.blank",
+      "file": "derived/filter_controls/reconstructed_shells/purple_selected_compact_blank.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.reconstructed.shells.purple.selected.standard.blank",
+      "file": "derived/filter_controls/reconstructed_shells/purple_selected_standard_blank.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.reconstructed.shells.steel.unselected.compact.blank",
+      "file": "derived/filter_controls/reconstructed_shells/steel_unselected_compact_blank.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.reconstructed.shells.steel.unselected.standard.blank",
+      "file": "derived/filter_controls/reconstructed_shells/steel_unselected_standard_blank.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.rune.location.dropdown.shell",
+      "file": "derived/filter_controls/rune_location_dropdown_shell.png",
+      "size_px": [
+        187,
+        44
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.rune.location.filter.card",
+      "file": "derived/filter_controls/rune_location_filter_card.png",
+      "size_px": [
+        202,
+        75
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.rune.type.all.button",
+      "file": "derived/filter_controls/rune_type_all_button.png",
+      "size_px": [
+        77,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.rune.type.ancient.button",
+      "file": "derived/filter_controls/rune_type_ancient_button.png",
+      "size_px": [
+        85,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.rune.type.filter.card",
+      "file": "derived/filter_controls/rune_type_filter_card.png",
+      "size_px": [
+        274,
+        75
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.filter.controls.rune.type.normal.button",
+      "file": "derived/filter_controls/rune_type_normal_button.png",
+      "size_px": [
+        79,
+        41
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.detail.rune.bottom.edge",
+      "file": "derived/modular_panels/detail_rune/bottom_edge.png",
+      "size_px": [
+        214,
+        52
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.detail.rune.center",
+      "file": "derived/modular_panels/detail_rune/center.png",
+      "size_px": [
+        214,
+        128
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.detail.rune.corner.bl",
+      "file": "derived/modular_panels/detail_rune/corner_bl.png",
+      "size_px": [
+        46,
+        52
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.detail.rune.corner.br",
+      "file": "derived/modular_panels/detail_rune/corner_br.png",
+      "size_px": [
+        46,
+        52
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.detail.rune.corner.tl",
+      "file": "derived/modular_panels/detail_rune/corner_tl.png",
+      "size_px": [
+        46,
+        52
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.detail.rune.corner.tr",
+      "file": "derived/modular_panels/detail_rune/corner_tr.png",
+      "size_px": [
+        46,
+        52
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.detail.rune.left.edge",
+      "file": "derived/modular_panels/detail_rune/left_edge.png",
+      "size_px": [
+        46,
+        128
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.detail.rune.preview.compact.420x300",
+      "file": "derived/modular_panels/detail_rune/preview_compact_420x300.png",
+      "size_px": [
+        420,
+        300
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.detail.rune.preview.tall.420x460",
+      "file": "derived/modular_panels/detail_rune/preview_tall_420x460.png",
+      "size_px": [
+        420,
+        460
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.detail.rune.preview.wide.560x340",
+      "file": "derived/modular_panels/detail_rune/preview_wide_560x340.png",
+      "size_px": [
+        560,
+        340
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.detail.rune.right.edge",
+      "file": "derived/modular_panels/detail_rune/right_edge.png",
+      "size_px": [
+        46,
+        128
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.detail.rune.top.center.crystal",
+      "file": "derived/modular_panels/detail_rune/top_center_crystal.png",
+      "size_px": [
+        96,
+        52
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.detail.rune.top.left",
+      "file": "derived/modular_panels/detail_rune/top_left.png",
+      "size_px": [
+        59,
+        52
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.detail.rune.top.right",
+      "file": "derived/modular_panels/detail_rune/top_right.png",
+      "size_px": [
+        59,
+        52
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.efficiency.b",
+      "file": "derived/modular_panels/efficiency/b.png",
+      "size_px": [
+        240,
+        28
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.efficiency.bl",
+      "file": "derived/modular_panels/efficiency/bl.png",
+      "size_px": [
+        30,
+        28
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.efficiency.br",
+      "file": "derived/modular_panels/efficiency/br.png",
+      "size_px": [
+        30,
+        28
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.efficiency.c",
+      "file": "derived/modular_panels/efficiency/c.png",
+      "size_px": [
+        240,
+        124
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.efficiency.header.overlay.fixed",
+      "file": "derived/modular_panels/efficiency/header_overlay_fixed.png",
+      "size_px": [
+        300,
+        67
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.efficiency.l",
+      "file": "derived/modular_panels/efficiency/l.png",
+      "size_px": [
+        30,
+        124
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.efficiency.preview.compact.360x270",
+      "file": "derived/modular_panels/efficiency/preview_compact_360x270.png",
+      "size_px": [
+        360,
+        270
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.efficiency.preview.tall.360x420",
+      "file": "derived/modular_panels/efficiency/preview_tall_360x420.png",
+      "size_px": [
+        360,
+        420
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.efficiency.preview.wide.500x320",
+      "file": "derived/modular_panels/efficiency/preview_wide_500x320.png",
+      "size_px": [
+        500,
+        320
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.efficiency.r",
+      "file": "derived/modular_panels/efficiency/r.png",
+      "size_px": [
+        30,
+        124
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.efficiency.t",
+      "file": "derived/modular_panels/efficiency/t.png",
+      "size_px": [
+        240,
+        30
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.efficiency.tl",
+      "file": "derived/modular_panels/efficiency/tl.png",
+      "size_px": [
+        30,
+        30
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.efficiency.tr",
+      "file": "derived/modular_panels/efficiency/tr.png",
+      "size_px": [
+        30,
+        30
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.main.purple.bl",
+      "file": "derived/modular_panels/main_purple/bl.png",
+      "size_px": [
+        42,
+        42
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.main.purple.bottom.edge",
+      "file": "derived/modular_panels/main_purple/bottom_edge.png",
+      "size_px": [
+        251,
+        42
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.main.purple.br",
+      "file": "derived/modular_panels/main_purple/br.png",
+      "size_px": [
+        42,
+        42
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.main.purple.center",
+      "file": "derived/modular_panels/main_purple/center.png",
+      "size_px": [
+        251,
+        144
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.main.purple.left.edge",
+      "file": "derived/modular_panels/main_purple/left_edge.png",
+      "size_px": [
+        42,
+        146
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.main.purple.preview.compact.430x300",
+      "file": "derived/modular_panels/main_purple/preview_compact_430x300.png",
+      "size_px": [
+        430,
+        300
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.main.purple.preview.tall.430x500",
+      "file": "derived/modular_panels/main_purple/preview_tall_430x500.png",
+      "size_px": [
+        430,
+        500
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.main.purple.preview.wide.560x360",
+      "file": "derived/modular_panels/main_purple/preview_wide_560x360.png",
+      "size_px": [
+        560,
+        360
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.main.purple.right.edge",
+      "file": "derived/modular_panels/main_purple/right_edge.png",
+      "size_px": [
+        42,
+        146
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.main.purple.tl",
+      "file": "derived/modular_panels/main_purple/tl.png",
+      "size_px": [
+        42,
+        42
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.main.purple.top.left",
+      "file": "derived/modular_panels/main_purple/top_left.png",
+      "size_px": [
+        84,
+        44
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.main.purple.top.ornament.fixed",
+      "file": "derived/modular_panels/main_purple/top_ornament_fixed.png",
+      "size_px": [
+        84,
+        58
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.main.purple.top.right",
+      "file": "derived/modular_panels/main_purple/top_right.png",
+      "size_px": [
+        83,
+        44
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.main.purple.tr",
+      "file": "derived/modular_panels/main_purple/tr.png",
+      "size_px": [
+        42,
+        42
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.b",
+      "file": "derived/modular_panels/right_list/b.png",
+      "size_px": [
+        125,
+        30
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.bl",
+      "file": "derived/modular_panels/right_list/bl.png",
+      "size_px": [
+        30,
+        30
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.body.source",
+      "file": "derived/modular_panels/right_list/body_source.png",
+      "size_px": [
+        185,
+        230
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.br",
+      "file": "derived/modular_panels/right_list/br.png",
+      "size_px": [
+        30,
+        30
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.center",
+      "file": "derived/modular_panels/right_list/center.png",
+      "size_px": [
+        125,
+        170
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.l",
+      "file": "derived/modular_panels/right_list/l.png",
+      "size_px": [
+        30,
+        170
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.preview.compact.230x360",
+      "file": "derived/modular_panels/right_list/preview_compact_230x360.png",
+      "size_px": [
+        230,
+        360
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.preview.tall.300x520",
+      "file": "derived/modular_panels/right_list/preview_tall_300x520.png",
+      "size_px": [
+        300,
+        520
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.preview.wide.300x360",
+      "file": "derived/modular_panels/right_list/preview_wide_300x360.png",
+      "size_px": [
+        300,
+        360
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.preview.with.scrollbar.tall",
+      "file": "derived/modular_panels/right_list/preview_with_scrollbar_tall.png",
+      "size_px": [
+        344,
+        520
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.preview.with.scrollbar.wide",
+      "file": "derived/modular_panels/right_list/preview_with_scrollbar_wide.png",
+      "size_px": [
+        344,
+        360
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.r",
+      "file": "derived/modular_panels/right_list/r.png",
+      "size_px": [
+        30,
+        170
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.scrollbar.strip.source",
+      "file": "derived/modular_panels/right_list/scrollbar_strip_source.png",
+      "size_px": [
+        44,
+        230
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.t",
+      "file": "derived/modular_panels/right_list/t.png",
+      "size_px": [
+        125,
+        30
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.tl",
+      "file": "derived/modular_panels/right_list/tl.png",
+      "size_px": [
+        30,
+        30
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.right.list.tr",
+      "file": "derived/modular_panels/right_list/tr.png",
+      "size_px": [
+        30,
+        30
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.sidebar.b",
+      "file": "derived/modular_panels/sidebar/b.png",
+      "size_px": [
+        140,
+        24
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.sidebar.bl",
+      "file": "derived/modular_panels/sidebar/bl.png",
+      "size_px": [
+        24,
+        24
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.sidebar.br",
+      "file": "derived/modular_panels/sidebar/br.png",
+      "size_px": [
+        24,
+        24
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.sidebar.c",
+      "file": "derived/modular_panels/sidebar/c.png",
+      "size_px": [
+        140,
+        270
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.sidebar.l",
+      "file": "derived/modular_panels/sidebar/l.png",
+      "size_px": [
+        24,
+        270
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.sidebar.preview.compact.210x318",
+      "file": "derived/modular_panels/sidebar/preview_compact_210x318.png",
+      "size_px": [
+        210,
+        318
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.sidebar.preview.tall.210x460",
+      "file": "derived/modular_panels/sidebar/preview_tall_210x460.png",
+      "size_px": [
+        210,
+        460
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.sidebar.preview.wide.290x318",
+      "file": "derived/modular_panels/sidebar/preview_wide_290x318.png",
+      "size_px": [
+        290,
+        318
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.sidebar.r",
+      "file": "derived/modular_panels/sidebar/r.png",
+      "size_px": [
+        24,
+        270
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.sidebar.scrollbar.overlay.fixed",
+      "file": "derived/modular_panels/sidebar/scrollbar_overlay_fixed.png",
+      "size_px": [
+        49,
+        318
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.sidebar.t",
+      "file": "derived/modular_panels/sidebar/t.png",
+      "size_px": [
+        140,
+        24
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.sidebar.tl",
+      "file": "derived/modular_panels/sidebar/tl.png",
+      "size_px": [
+        24,
+        24
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.modular.panels.sidebar.tr",
+      "file": "derived/modular_panels/sidebar/tr.png",
+      "size_px": [
+        24,
+        24
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.navigation.scrollbars.scroll.arrow.down",
+      "file": "derived/navigation_scrollbars/scroll_arrow_down.png",
+      "size_px": [
+        36,
+        43
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.navigation.scrollbars.scroll.arrow.up",
+      "file": "derived/navigation_scrollbars/scroll_arrow_up.png",
+      "size_px": [
+        36,
+        44
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.navigation.scrollbars.scroll.thumb",
+      "file": "derived/navigation_scrollbars/scroll_thumb.png",
+      "size_px": [
+        34,
+        84
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.navigation.scrollbars.scroll.track.tile.experimental",
+      "file": "derived/navigation_scrollbars/scroll_track_tile_experimental.png",
+      "size_px": [
+        30,
+        48
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.navigation.scrollbars.scrollbar.assembled.reference",
+      "file": "derived/navigation_scrollbars/scrollbar_assembled_reference.png",
+      "size_px": [
+        44,
+        230
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.panel.ornament.separation.experiments.detail.panel.base.no.top.gem.experiment",
+      "file": "derived/panel_ornament_separation_experiments/detail_panel_base_no_top_gem_EXPERIMENT.png",
+      "size_px": [
+        306,
+        232
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.panel.ornament.separation.experiments.detail.panel.compact.9slice.experiment",
+      "file": "derived/panel_ornament_separation_experiments/detail_panel_compact_9slice_EXPERIMENT.png",
+      "size_px": [
+        290,
+        250
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.panel.ornament.separation.experiments.detail.panel.top.gem.overlay.experiment",
+      "file": "derived/panel_ornament_separation_experiments/detail_panel_top_gem_overlay_EXPERIMENT.png",
+      "size_px": [
+        306,
+        232
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.panel.ornament.separation.experiments.detail.panel.wide.9slice.experiment",
+      "file": "derived/panel_ornament_separation_experiments/detail_panel_wide_9slice_EXPERIMENT.png",
+      "size_px": [
+        620,
+        330
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.rune.table.table.header.opaque",
+      "file": "derived/rune_table/table_header_opaque.png",
+      "size_px": [
+        1200,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.rune.table.table.row.alternate.opaque",
+      "file": "derived/rune_table/table_row_alternate_opaque.png",
+      "size_px": [
+        1200,
+        42
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.rune.table.table.row.hover.opaque",
+      "file": "derived/rune_table/table_row_hover_opaque.png",
+      "size_px": [
+        1200,
+        42
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.rune.table.table.row.normal.opaque",
+      "file": "derived/rune_table/table_row_normal_opaque.png",
+      "size_px": [
+        1200,
+        42
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.rune.table.table.row.selected.opaque",
+      "file": "derived/rune_table/table_row_selected_opaque.png",
+      "size_px": [
+        1200,
+        42
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.details.disabled",
+      "file": "derived/toolbar_buttons/details/disabled.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.details.hover",
+      "file": "derived/toolbar_buttons/details/hover.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.details.normal",
+      "file": "derived/toolbar_buttons/details/normal.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.details.pressed",
+      "file": "derived/toolbar_buttons/details/pressed.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.filters.disabled",
+      "file": "derived/toolbar_buttons/filters/disabled.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.filters.hover",
+      "file": "derived/toolbar_buttons/filters/hover.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.filters.normal",
+      "file": "derived/toolbar_buttons/filters/normal.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.filters.pressed",
+      "file": "derived/toolbar_buttons/filters/pressed.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.graph.disabled",
+      "file": "derived/toolbar_buttons/graph/disabled.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.graph.hover",
+      "file": "derived/toolbar_buttons/graph/hover.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.graph.normal",
+      "file": "derived/toolbar_buttons/graph/normal.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.graph.pressed",
+      "file": "derived/toolbar_buttons/graph/pressed.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.open.export.disabled",
+      "file": "derived/toolbar_buttons/open_export/disabled.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.open.export.hover",
+      "file": "derived/toolbar_buttons/open_export/hover.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.open.export.normal",
+      "file": "derived/toolbar_buttons/open_export/normal.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.open.export.pressed",
+      "file": "derived/toolbar_buttons/open_export/pressed.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.reload.disabled",
+      "file": "derived/toolbar_buttons/reload/disabled.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.reload.hover",
+      "file": "derived/toolbar_buttons/reload/hover.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.reload.normal",
+      "file": "derived/toolbar_buttons/reload/normal.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.reload.pressed",
+      "file": "derived/toolbar_buttons/reload/pressed.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.sidebar.disabled",
+      "file": "derived/toolbar_buttons/sidebar/disabled.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.sidebar.hover",
+      "file": "derived/toolbar_buttons/sidebar/hover.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.sidebar.normal",
+      "file": "derived/toolbar_buttons/sidebar/normal.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.toolbar.buttons.sidebar.pressed",
+      "file": "derived/toolbar_buttons/sidebar/pressed.png",
+      "size_px": [
+        132,
+        56
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.crown.disabled",
+      "file": "derived/utility_icon_states/atlas1_icon_crown_disabled.png",
+      "size_px": [
+        65,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.crown.hover",
+      "file": "derived/utility_icon_states/atlas1_icon_crown_hover.png",
+      "size_px": [
+        65,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.crown.normal",
+      "file": "derived/utility_icon_states/atlas1_icon_crown_normal.png",
+      "size_px": [
+        65,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.crown.pressed",
+      "file": "derived/utility_icon_states/atlas1_icon_crown_pressed.png",
+      "size_px": [
+        65,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.filter.disabled",
+      "file": "derived/utility_icon_states/atlas1_icon_filter_disabled.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.filter.hover",
+      "file": "derived/utility_icon_states/atlas1_icon_filter_hover.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.filter.normal",
+      "file": "derived/utility_icon_states/atlas1_icon_filter_normal.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.filter.pressed",
+      "file": "derived/utility_icon_states/atlas1_icon_filter_pressed.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.graph.disabled",
+      "file": "derived/utility_icon_states/atlas1_icon_graph_disabled.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.graph.hover",
+      "file": "derived/utility_icon_states/atlas1_icon_graph_hover.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.graph.normal",
+      "file": "derived/utility_icon_states/atlas1_icon_graph_normal.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.graph.pressed",
+      "file": "derived/utility_icon_states/atlas1_icon_graph_pressed.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.help.disabled",
+      "file": "derived/utility_icon_states/atlas1_icon_help_disabled.png",
+      "size_px": [
+        66,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.help.hover",
+      "file": "derived/utility_icon_states/atlas1_icon_help_hover.png",
+      "size_px": [
+        66,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.help.normal",
+      "file": "derived/utility_icon_states/atlas1_icon_help_normal.png",
+      "size_px": [
+        66,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.help.pressed",
+      "file": "derived/utility_icon_states/atlas1_icon_help_pressed.png",
+      "size_px": [
+        66,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.info.disabled",
+      "file": "derived/utility_icon_states/atlas1_icon_info_disabled.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.info.hover",
+      "file": "derived/utility_icon_states/atlas1_icon_info_hover.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.info.normal",
+      "file": "derived/utility_icon_states/atlas1_icon_info_normal.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.info.pressed",
+      "file": "derived/utility_icon_states/atlas1_icon_info_pressed.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.search.disabled",
+      "file": "derived/utility_icon_states/atlas1_icon_search_disabled.png",
+      "size_px": [
+        66,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.search.hover",
+      "file": "derived/utility_icon_states/atlas1_icon_search_hover.png",
+      "size_px": [
+        66,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.search.normal",
+      "file": "derived/utility_icon_states/atlas1_icon_search_normal.png",
+      "size_px": [
+        66,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.search.pressed",
+      "file": "derived/utility_icon_states/atlas1_icon_search_pressed.png",
+      "size_px": [
+        66,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.settings.disabled",
+      "file": "derived/utility_icon_states/atlas1_icon_settings_disabled.png",
+      "size_px": [
+        65,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.settings.hover",
+      "file": "derived/utility_icon_states/atlas1_icon_settings_hover.png",
+      "size_px": [
+        65,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.settings.normal",
+      "file": "derived/utility_icon_states/atlas1_icon_settings_normal.png",
+      "size_px": [
+        65,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.settings.pressed",
+      "file": "derived/utility_icon_states/atlas1_icon_settings_pressed.png",
+      "size_px": [
+        65,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.star.disabled",
+      "file": "derived/utility_icon_states/atlas1_icon_star_disabled.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.star.hover",
+      "file": "derived/utility_icon_states/atlas1_icon_star_hover.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.star.normal",
+      "file": "derived/utility_icon_states/atlas1_icon_star_normal.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "derived.utility.icon.states.atlas1.icon.star.pressed",
+      "file": "derived/utility_icon_states/atlas1_icon_star_pressed.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "docs.nine.slice.assessment.atlas1.panel.large.purple.compact.9slice.test",
+      "file": "docs/nine_slice_assessment/atlas1_panel_large_purple_compact_9slice_TEST.png",
+      "size_px": [
+        280,
+        230
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "docs.nine.slice.assessment.atlas1.panel.large.purple.wide.9slice.test",
+      "file": "docs/nine_slice_assessment/atlas1_panel_large_purple_wide_9slice_TEST.png",
+      "size_px": [
+        720,
+        400
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "docs.nine.slice.assessment.atlas2.panel.large.compact.9slice.test",
+      "file": "docs/nine_slice_assessment/atlas2_panel_large_compact_9slice_TEST.png",
+      "size_px": [
+        280,
+        230
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "docs.nine.slice.assessment.atlas2.panel.large.wide.9slice.test",
+      "file": "docs/nine_slice_assessment/atlas2_panel_large_wide_9slice_TEST.png",
+      "size_px": [
+        720,
+        400
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "docs.nine.slice.assessment.atlas2.panel.narrow.compact.9slice.test",
+      "file": "docs/nine_slice_assessment/atlas2_panel_narrow_compact_9slice_TEST.png",
+      "size_px": [
+        280,
+        230
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "docs.nine.slice.assessment.atlas2.panel.narrow.wide.9slice.test",
+      "file": "docs/nine_slice_assessment/atlas2_panel_narrow_wide_9slice_TEST.png",
+      "size_px": [
+        720,
+        400
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "background.main",
+      "file": "source/Mystical Floating Ruins Arena.png",
+      "size_px": [
+        1672,
+        941
+      ],
+      "mode": "cover"
+    },
+    {
+      "id": "source.a.high.resolution.game.ui.asset.atlas.gui.skin",
+      "file": "source/a_high_resolution_game_ui_asset_atlas_gui_skin.png",
+      "size_px": [
+        1536,
+        1024
+      ],
+      "mode": "stretch"
+    },
+    {
+      "id": "source.a.high.resolution.polished.game.ui.skin.asset.she",
+      "file": "source/a_high_resolution_polished_game_ui_skin_asset_she.png",
+      "size_px": [
+        1536,
+        1024
+      ],
+      "mode": "stretch"
+    }
+  ]
+}

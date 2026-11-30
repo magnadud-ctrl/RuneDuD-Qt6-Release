@@ -1,0 +1,89 @@
+{
+  "component": "sidebar_panel_modular_experiment",
+  "source": "crops/atlas1_panel_sidebar.png",
+  "source_size_px": [
+    233,
+    318
+  ],
+  "status": "experimental_not_production_approved",
+  "strategy": "Provisional scrollbar strip separated from list body; body uses 9-piece frame. Scrollbar overlay remains native-size.",
+  "scrollbar_source_rect_px": [
+    184,
+    0,
+    233,
+    318
+  ],
+  "body_source_rect_px": [
+    0,
+    0,
+    188,
+    318
+  ],
+  "body_nine_slice_regions_px": {
+    "tl": [
+      0,
+      0,
+      24,
+      24
+    ],
+    "t": [
+      24,
+      0,
+      164,
+      24
+    ],
+    "tr": [
+      164,
+      0,
+      188,
+      24
+    ],
+    "l": [
+      0,
+      24,
+      24,
+      294
+    ],
+    "c": [
+      24,
+      24,
+      164,
+      294
+    ],
+    "r": [
+      164,
+      24,
+      188,
+      294
+    ],
+    "bl": [
+      0,
+      294,
+      24,
+      318
+    ],
+    "b": [
+      24,
+      294,
+      164,
+      318
+    ],
+    "br": [
+      164,
+      294,
+      188,
+      318
+    ]
+  },
+  "previews": [
+    "preview_wide_290x318.png",
+    "preview_compact_210x318.png",
+    "preview_tall_210x460.png"
+  ],
+  "limitations": [
+    "Scrollbar crop overlaps body boundary slightly and requires alpha-edge inspection.",
+    "Scrollbar is a single fixed-size strip; thumb/track/buttons must be separated for genuine vertical resizing.",
+    "List row separators are baked into body and may stretch.",
+    "Nine-slice not validated in Qt runtime."
+  ]
+}

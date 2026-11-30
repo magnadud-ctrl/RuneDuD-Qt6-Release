@@ -1,0 +1,359 @@
+{
+  "schema_version": 1,
+  "status": "prototype-derived-states-not-production-certified",
+  "note": "These variants are mechanical visual treatments for review only. They do not establish final button-state art or toolbar mapping. Original source crops remain unchanged.",
+  "assets": [
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_crown_normal.png",
+      "source": "crops/individual/atlas1_icon_crown.png",
+      "state": "normal",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        65,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_crown_hover.png",
+      "source": "crops/individual/atlas1_icon_crown.png",
+      "state": "hover",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        65,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_crown_pressed.png",
+      "source": "crops/individual/atlas1_icon_crown.png",
+      "state": "pressed",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        65,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_crown_disabled.png",
+      "source": "crops/individual/atlas1_icon_crown.png",
+      "state": "disabled",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        65,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_filter_normal.png",
+      "source": "crops/individual/atlas1_icon_filter.png",
+      "state": "normal",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_filter_hover.png",
+      "source": "crops/individual/atlas1_icon_filter.png",
+      "state": "hover",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_filter_pressed.png",
+      "source": "crops/individual/atlas1_icon_filter.png",
+      "state": "pressed",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_filter_disabled.png",
+      "source": "crops/individual/atlas1_icon_filter.png",
+      "state": "disabled",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_graph_normal.png",
+      "source": "crops/individual/atlas1_icon_graph.png",
+      "state": "normal",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_graph_hover.png",
+      "source": "crops/individual/atlas1_icon_graph.png",
+      "state": "hover",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_graph_pressed.png",
+      "source": "crops/individual/atlas1_icon_graph.png",
+      "state": "pressed",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_graph_disabled.png",
+      "source": "crops/individual/atlas1_icon_graph.png",
+      "state": "disabled",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_help_normal.png",
+      "source": "crops/individual/atlas1_icon_help.png",
+      "state": "normal",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        66,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_help_hover.png",
+      "source": "crops/individual/atlas1_icon_help.png",
+      "state": "hover",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        66,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_help_pressed.png",
+      "source": "crops/individual/atlas1_icon_help.png",
+      "state": "pressed",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        66,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_help_disabled.png",
+      "source": "crops/individual/atlas1_icon_help.png",
+      "state": "disabled",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        66,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_info_normal.png",
+      "source": "crops/individual/atlas1_icon_info.png",
+      "state": "normal",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_info_hover.png",
+      "source": "crops/individual/atlas1_icon_info.png",
+      "state": "hover",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_info_pressed.png",
+      "source": "crops/individual/atlas1_icon_info.png",
+      "state": "pressed",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_info_disabled.png",
+      "source": "crops/individual/atlas1_icon_info.png",
+      "state": "disabled",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_search_normal.png",
+      "source": "crops/individual/atlas1_icon_search.png",
+      "state": "normal",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        66,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_search_hover.png",
+      "source": "crops/individual/atlas1_icon_search.png",
+      "state": "hover",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        66,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_search_pressed.png",
+      "source": "crops/individual/atlas1_icon_search.png",
+      "state": "pressed",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        66,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_search_disabled.png",
+      "source": "crops/individual/atlas1_icon_search.png",
+      "state": "disabled",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        66,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_settings_normal.png",
+      "source": "crops/individual/atlas1_icon_settings.png",
+      "state": "normal",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        65,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_settings_hover.png",
+      "source": "crops/individual/atlas1_icon_settings.png",
+      "state": "hover",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        65,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_settings_pressed.png",
+      "source": "crops/individual/atlas1_icon_settings.png",
+      "state": "pressed",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        65,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_settings_disabled.png",
+      "source": "crops/individual/atlas1_icon_settings.png",
+      "state": "disabled",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        65,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_star_normal.png",
+      "source": "crops/individual/atlas1_icon_star.png",
+      "state": "normal",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_star_hover.png",
+      "source": "crops/individual/atlas1_icon_star.png",
+      "state": "hover",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_star_pressed.png",
+      "source": "crops/individual/atlas1_icon_star.png",
+      "state": "pressed",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    },
+    {
+      "asset": "derived/utility_icon_states/atlas1_icon_star_disabled.png",
+      "source": "crops/individual/atlas1_icon_star.png",
+      "state": "disabled",
+      "derivation": "brightness/saturation/opacity treatment; not a source-authored interaction state",
+      "size_px": [
+        64,
+        64
+      ],
+      "nine_slice": false
+    }
+  ]
+}
