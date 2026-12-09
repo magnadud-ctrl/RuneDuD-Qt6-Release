@@ -1,0 +1,91 @@
+{
+  "component": "right_list_panel_modular_experiment",
+  "source": "crops/atlas1_panel_right_list.png",
+  "source_size_px": [
+    225,
+    230
+  ],
+  "status": "experimental_not_production_approved",
+  "strategy": "Separate fixed-width scrollbar strip and nine-piece list body.",
+  "scrollbar_source_rect_px": [
+    181,
+    0,
+    225,
+    230
+  ],
+  "body_source_rect_px": [
+    0,
+    0,
+    185,
+    230
+  ],
+  "body_nine_slice_regions_px": {
+    "tl": [
+      0,
+      0,
+      30,
+      30
+    ],
+    "t": [
+      30,
+      0,
+      155,
+      30
+    ],
+    "tr": [
+      155,
+      0,
+      185,
+      30
+    ],
+    "l": [
+      0,
+      30,
+      30,
+      200
+    ],
+    "center": [
+      30,
+      30,
+      155,
+      200
+    ],
+    "r": [
+      155,
+      30,
+      185,
+      200
+    ],
+    "bl": [
+      0,
+      200,
+      30,
+      230
+    ],
+    "b": [
+      30,
+      200,
+      155,
+      230
+    ],
+    "br": [
+      155,
+      200,
+      185,
+      230
+    ]
+  },
+  "previews": [
+    "preview_wide_300x360.png",
+    "preview_compact_230x360.png",
+    "preview_tall_300x520.png",
+    "preview_with_scrollbar_wide.png",
+    "preview_with_scrollbar_tall.png"
+  ],
+  "limitations": [
+    "Scrollbar strip overlaps the body source by 4 pixels to preserve the original seam; inspect alpha edge at integration.",
+    "Scrollbar is still one combined strip; thumb, track and arrow buttons are not independently resizable.",
+    "Row banding is baked into the center source and may stretch.",
+    "Preview is not a Qt runtime test; no production approval."
+  ]
+}

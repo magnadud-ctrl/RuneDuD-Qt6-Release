@@ -1,0 +1,89 @@
+{
+  "component": "efficiency_panel_modular_experiment",
+  "source": "crops/atlas1_panel_efficiency.png",
+  "source_size_px": [
+    300,
+    230
+  ],
+  "status": "experimental_not_production_approved",
+  "strategy": "Fixed-size title/header overlay plus 9-piece body frame. Header text remains baked into overlay.",
+  "header_overlay_source_rect_px": [
+    0,
+    0,
+    300,
+    67
+  ],
+  "body_source_rect_px": [
+    0,
+    48,
+    300,
+    230
+  ],
+  "body_nine_slice_regions_px": {
+    "tl": [
+      0,
+      0,
+      30,
+      30
+    ],
+    "t": [
+      30,
+      0,
+      270,
+      30
+    ],
+    "tr": [
+      270,
+      0,
+      300,
+      30
+    ],
+    "l": [
+      0,
+      30,
+      30,
+      154
+    ],
+    "c": [
+      30,
+      30,
+      270,
+      154
+    ],
+    "r": [
+      270,
+      30,
+      300,
+      154
+    ],
+    "bl": [
+      0,
+      154,
+      30,
+      182
+    ],
+    "b": [
+      30,
+      154,
+      270,
+      182
+    ],
+    "br": [
+      270,
+      154,
+      300,
+      182
+    ]
+  },
+  "previews": [
+    "preview_wide_500x320.png",
+    "preview_compact_360x270.png",
+    "preview_tall_360x420.png"
+  ],
+  "limitations": [
+    "Header includes baked Portuguese title and cannot be localized independently.",
+    "Header/body overlap is provisional and requires visual review.",
+    "Nine-slice margins and alpha edges are not validated in Qt.",
+    "This is an image composition experiment, not a production skin asset."
+  ]
+}

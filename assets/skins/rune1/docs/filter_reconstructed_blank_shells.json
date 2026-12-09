@@ -1,0 +1,89 @@
+{
+  "title": "Filter controls \u2014 reconstructed blank shells",
+  "status": "experimental_visual_review_required",
+  "approach": "Drawn as original raster UI shells with no baked text; not derived by removing labels from atlas pixels.",
+  "assets": [
+    {
+      "id": "blue_selected_standard",
+      "file": "blue_selected_standard_blank.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "status": "reconstructed_blank_shell_experimental",
+      "text": "none",
+      "states": "single appearance only"
+    },
+    {
+      "id": "blue_selected_compact",
+      "file": "blue_selected_compact_blank.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "status": "reconstructed_blank_shell_experimental",
+      "text": "none",
+      "states": "single appearance only"
+    },
+    {
+      "id": "steel_unselected_standard",
+      "file": "steel_unselected_standard_blank.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "status": "reconstructed_blank_shell_experimental",
+      "text": "none",
+      "states": "single appearance only"
+    },
+    {
+      "id": "steel_unselected_compact",
+      "file": "steel_unselected_compact_blank.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "status": "reconstructed_blank_shell_experimental",
+      "text": "none",
+      "states": "single appearance only"
+    },
+    {
+      "id": "purple_selected_standard",
+      "file": "purple_selected_standard_blank.png",
+      "size_px": [
+        120,
+        43
+      ],
+      "status": "reconstructed_blank_shell_experimental",
+      "text": "none",
+      "states": "single appearance only"
+    },
+    {
+      "id": "purple_selected_compact",
+      "file": "purple_selected_compact_blank.png",
+      "size_px": [
+        52,
+        41
+      ],
+      "status": "reconstructed_blank_shell_experimental",
+      "text": "none",
+      "states": "single appearance only"
+    },
+    {
+      "id": "filter_group_card_blank",
+      "file": "filter_group_card_blank.png",
+      "size_px": [
+        274,
+        75
+      ],
+      "status": "reconstructed_blank_shell_experimental",
+      "text": "none"
+    }
+  ],
+  "constraints": [
+    "The source atlas remains the visual reference.",
+    "Only one appearance per shell is included; hover, pressed, disabled and focus states remain to be designed.",
+    "Standard shell dimensions are prototypes; Qt layout and NineSlice scaling must be validated.",
+    "No RuneDuD source code or Artefactos window was changed."
+  ]
+}

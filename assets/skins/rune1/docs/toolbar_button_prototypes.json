@@ -1,0 +1,313 @@
+{
+  "purpose": "Six-toolbar-button prototype package. Blank blue plate is reused consistently; icons are separate vector overlays. State appearances are synthetic review prototypes, not artist-authored final states.",
+  "states": [
+    "normal",
+    "hover",
+    "pressed",
+    "disabled"
+  ],
+  "buttons": [
+    "open_export",
+    "reload",
+    "sidebar",
+    "filters",
+    "details",
+    "graph"
+  ],
+  "assets": [
+    {
+      "button": "open_export",
+      "state": "normal",
+      "plate_file": "derived/toolbar_buttons/open_export/normal.png",
+      "icon_overlay": "icons/toolbar/open_export.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "open_export",
+      "state": "hover",
+      "plate_file": "derived/toolbar_buttons/open_export/hover.png",
+      "icon_overlay": "icons/toolbar/open_export.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "open_export",
+      "state": "pressed",
+      "plate_file": "derived/toolbar_buttons/open_export/pressed.png",
+      "icon_overlay": "icons/toolbar/open_export.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "open_export",
+      "state": "disabled",
+      "plate_file": "derived/toolbar_buttons/open_export/disabled.png",
+      "icon_overlay": "icons/toolbar/open_export.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "reload",
+      "state": "normal",
+      "plate_file": "derived/toolbar_buttons/reload/normal.png",
+      "icon_overlay": "icons/toolbar/reload.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "reload",
+      "state": "hover",
+      "plate_file": "derived/toolbar_buttons/reload/hover.png",
+      "icon_overlay": "icons/toolbar/reload.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "reload",
+      "state": "pressed",
+      "plate_file": "derived/toolbar_buttons/reload/pressed.png",
+      "icon_overlay": "icons/toolbar/reload.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "reload",
+      "state": "disabled",
+      "plate_file": "derived/toolbar_buttons/reload/disabled.png",
+      "icon_overlay": "icons/toolbar/reload.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "sidebar",
+      "state": "normal",
+      "plate_file": "derived/toolbar_buttons/sidebar/normal.png",
+      "icon_overlay": "icons/toolbar/sidebar.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "sidebar",
+      "state": "hover",
+      "plate_file": "derived/toolbar_buttons/sidebar/hover.png",
+      "icon_overlay": "icons/toolbar/sidebar.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "sidebar",
+      "state": "pressed",
+      "plate_file": "derived/toolbar_buttons/sidebar/pressed.png",
+      "icon_overlay": "icons/toolbar/sidebar.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "sidebar",
+      "state": "disabled",
+      "plate_file": "derived/toolbar_buttons/sidebar/disabled.png",
+      "icon_overlay": "icons/toolbar/sidebar.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "filters",
+      "state": "normal",
+      "plate_file": "derived/toolbar_buttons/filters/normal.png",
+      "icon_overlay": "icons/toolbar/filters.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "filters",
+      "state": "hover",
+      "plate_file": "derived/toolbar_buttons/filters/hover.png",
+      "icon_overlay": "icons/toolbar/filters.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "filters",
+      "state": "pressed",
+      "plate_file": "derived/toolbar_buttons/filters/pressed.png",
+      "icon_overlay": "icons/toolbar/filters.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "filters",
+      "state": "disabled",
+      "plate_file": "derived/toolbar_buttons/filters/disabled.png",
+      "icon_overlay": "icons/toolbar/filters.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "details",
+      "state": "normal",
+      "plate_file": "derived/toolbar_buttons/details/normal.png",
+      "icon_overlay": "icons/toolbar/details.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "details",
+      "state": "hover",
+      "plate_file": "derived/toolbar_buttons/details/hover.png",
+      "icon_overlay": "icons/toolbar/details.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "details",
+      "state": "pressed",
+      "plate_file": "derived/toolbar_buttons/details/pressed.png",
+      "icon_overlay": "icons/toolbar/details.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "details",
+      "state": "disabled",
+      "plate_file": "derived/toolbar_buttons/details/disabled.png",
+      "icon_overlay": "icons/toolbar/details.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "graph",
+      "state": "normal",
+      "plate_file": "derived/toolbar_buttons/graph/normal.png",
+      "icon_overlay": "icons/toolbar/graph.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "graph",
+      "state": "hover",
+      "plate_file": "derived/toolbar_buttons/graph/hover.png",
+      "icon_overlay": "icons/toolbar/graph.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "graph",
+      "state": "pressed",
+      "plate_file": "derived/toolbar_buttons/graph/pressed.png",
+      "icon_overlay": "icons/toolbar/graph.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    },
+    {
+      "button": "graph",
+      "state": "disabled",
+      "plate_file": "derived/toolbar_buttons/graph/disabled.png",
+      "icon_overlay": "icons/toolbar/graph.svg",
+      "source_plate": "crops/individual/blank_button_row_a_01.png",
+      "status": "prototype_derived_state_requires_visual_approval",
+      "size_px": [
+        132,
+        56
+      ]
+    }
+  ],
+  "notes": [
+    "Toolbar text must be rendered by Qt, not baked into images.",
+    "Icon SVGs are separate overlays and can be recolored/scaled independently.",
+    "The plate source contains partial alpha/composited effects; inspect against the actual background before production.",
+    "No engine manifest has been generated."
+  ]
+}
